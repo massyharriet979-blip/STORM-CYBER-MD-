@@ -14,7 +14,6 @@
     "@distube/ytdl-core": "^5.2.2",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@imgly/background-removal": "^1.7.0",
-    "@silent404/baileys": "^7.2.2",
     "@supabase/supabase-js": "^2.120.0",
     "@whiskeysockets/baileys": "^7.2.0",
     "acorn": "^8.19.0",
